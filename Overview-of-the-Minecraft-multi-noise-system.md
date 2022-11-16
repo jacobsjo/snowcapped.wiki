@@ -13,7 +13,11 @@ The goal of the muli-noise system is to determine which biome is supposed to be 
 Regardless of their name, all 6 inputs behave the same way. The default input calculations in vanilla Minecraft calculate a noise for the first 5 inputs and use the depth below the surface for `depth`
 
 ### Biome selection
-To determine the biome, the system first calculates the value for each of the inputs at the given X, Y, Z position. Then, based on the configuration, the biome that best fits the inputs is chosen. To configuration consists of a list of biomes with ideal inputs (usually giving a minimum and maximum value for each input). If the input is not ideal for any listed biome, the biome with the closest (euclidian) distance between the input and the ideal ranges is used.
+To determine the biome, the system first calculates the value for each of the inputs at the given X, Y, Z position. Then, based on the configuration, the biome that best fits the inputs is chosen. To configuration consists of a list of biomes with ideal inputs (usually giving a minimum and maximum value for each input). If the input is not ideal for any listed biome, the biome with the closest (euclidian) distance between the input and the ideal ranges is used. Note that the same biome can be listed multiple times to allow for multiple ideal ranges.
+
+The vanilla configuration defines biomes with ideal parameters covering the entire possible input ranges, at `depth` 0; and some additional entries for cave biomes.
+
+**Snowcapped is an editor for these configurations.**
 
 ### Example
 For example, the following entry defines the ideal inputs for the `minecraft:mushroom_fields` biome:
