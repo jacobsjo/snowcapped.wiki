@@ -4,6 +4,7 @@ Snowcapped is an editor for Minecraft 1.19 multi-noise biome configurations. Tha
 
 See the following pages depending on your needs:
 - [Overview of the Minecraft multi-noise system](wiki/Overview-of-the-Minecraft-multi-noise-system)
+- [Snowcapped UI](wiki/Snowcapped-UI)
 - [Overview of the Grids in Snowcapped](wiki/Snowcapped-Grids)
 - [TODO] Getting Started: Modifying the vanilla overworld
 - [TODO] Working with custom terrain
