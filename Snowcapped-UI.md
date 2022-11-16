@@ -38,5 +38,7 @@ The dimension edited using Snowcapped can be exported in 2 ways:
 1. Click the "Download as zip" button next to the "Snowcapped Data" datapack in the Settings.
 2. On a supporting browser*: Click the "Insert" button next to a loaded custom folder datapack (not zip), this will insert the dimension file directly into the opened folder.
 
+** the exported dimension file can not be imported again, so make sure to also save the Snowcapped file separately**
+
 -------------
 *supporting browsers: Chrome >= 86, Edge >= 86, Opera >= 72, Safari >=15.2, **not Firefox**
