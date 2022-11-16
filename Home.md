@@ -6,5 +6,4 @@ See the following pages depending on your needs:
 - [Overview of the Minecraft multi-noise system](wiki/Overview-of-the-Minecraft-multi-noise-system)
 - [Overview of the Grids in Snowcapped](wiki/Snowcapped-Grids)
 - [TODO] Getting Started: Modifying the vanilla overworld
-- [TODO] Overview of the vanilla overworld configuration
 - [TODO] Working with custom terrain
