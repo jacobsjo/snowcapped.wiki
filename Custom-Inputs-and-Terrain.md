@@ -11,7 +11,7 @@ You need to uncheck the "2d Input" checkbox in the map:
  - If your input for `depth` is not linear with y level (i.e. is always changing by `x` for each y value).
 
 ### Surface calculation
-Secondly, you need to make sure the surface calculation by Snowcapped is correct. For this calculation Snowcapped uses a special 2d density function that maps x,z to the desired y value. The name of this density function is determined as follows:
+Secondly, you need to make sure the surface calculation by Snowcapped is correct. For this calculation Snowcapped uses a special 2d density function that maps x,z to the desired y value. If you use the default noise settings name (`minecraft:overworld`) and the terrain is generated in a normal way from the `minecraft:overworld/offset` density function (spline), you don't need to do anything. Otherwise you might need to override this special density function. The name of this density function is determined as follows:
 
 Given noise settings `[namespace]:[path/to]/[noise_setting1]` and dimension `[test]:[dir]/[dimension1]`, snowcapped will look in the following places for a 2d density function with maps x,z to surface height:
 - `[namespace]:[path/to]/[noise_settings1]/snowcapped_surface`
