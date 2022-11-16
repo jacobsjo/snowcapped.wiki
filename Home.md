@@ -7,5 +7,4 @@ See the following pages depending on your needs:
 - [Overview of the Minecraft multi-noise system](wiki/Overview-of-the-Minecraft-multi-noise-system)
 - [Snowcapped UI](wiki/Snowcapped-UI)
 - [Overview of the Grids in Snowcapped](wiki/Snowcapped-Grids)
-- [TODO] Getting Started: Modifying the vanilla overworld
 - [Working with custom inputs and terrain](wiki/Custom-Inputs-and-Terrain)
