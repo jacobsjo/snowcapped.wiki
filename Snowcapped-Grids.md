@@ -21,7 +21,7 @@ Below is the vanilla "Middle" Layout that is used in normal (flat) areas of the 
 ![Layout](https://user-images.githubusercontent.com/10163794/202241080-177f657e-00b3-4726-8d8b-5234899cd6e5.png)
 
 ### Slices
-Slices are one layer above Layouts. They define which Layout (or Biome) to use based on `erosion`, `continentalness`, and the `"Mode"`.
+Slices are one layer above Layouts. They define which Layout (or Biome) to use based on `erosion`, `continentalness`, and the `"Mode"`. Open a slice with **right click**
 
 Slices can be painted with Biomes and Layouts. As before use **left click** to select a Layout or Biome to paint and then **left click** a grid cell to paint. Again, you can also paint an other Slice to use as a reference, and use **Ctrl** to only paint for one "Mode".
 
@@ -31,3 +31,13 @@ Below is the vanilla "Low Slice" that is used in areas close to the river. Note 
 
 ![Slice](https://user-images.githubusercontent.com/10163794/202248379-305c4f57-dd63-41fa-893c-7c223f4116b2.png)
 
+### Dimension
+Their is only one Dimension grid, named "Biomes". It defines which slice to use based on `weirdness` and `depth`.
+
+As before, you can paint in the grid by selecting a Slice, Layout, or Biome with **left click** and paint using **left click** in the grid. The grid borders can be changed using the "Edit Grid" button.
+
+Additionally you can select which mode to use in the referenced Slices and Layouts for each column (`weirdness`) by clicking the "A"/"B" button above the column.
+
+Below is the vanilla dimension grid:
+
+![Dimension](https://user-images.githubusercontent.com/10163794/202251801-e77b1cb2-8839-49c0-bc9e-07660e3cc246.png)
