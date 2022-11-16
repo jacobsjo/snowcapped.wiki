@@ -8,4 +8,4 @@ See the following pages depending on your needs:
 - [Snowcapped UI](wiki/Snowcapped-UI)
 - [Overview of the Grids in Snowcapped](wiki/Snowcapped-Grids)
 - [TODO] Getting Started: Modifying the vanilla overworld
-- [TODO] Working with custom terrain
+- [Working with custom inputs and terrain](wiki/Custom-Inputs-and-Terrain)
