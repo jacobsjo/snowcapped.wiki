@@ -3,7 +3,7 @@
 Snowcapped is an editor for Minecraft 1.19 multi-noise biome configurations. That means you can use it to define where in the world each biome is placed. The structure of Snowcapped is based on how the vanilla overworld is build.
 
 See the following pages depending on your needs:
-- [TODO] Overview of the Minecraft multi-noise system
+- [Overview of the Minecraft multi-noise system](wiki/Overview-of-the-Minecraft-multi-noise-system)
 - [TODO] Overview of Snowcapped Systems
 - [TODO] Getting Started: Modifying the vanilla overworld
 - [TODO] Overview of the vanilla overworld configuration
