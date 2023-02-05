@@ -14,7 +14,7 @@ The menu at the top of the screen includes a list of buttons to:
 - open the **settings**
 
 ### Editor and Sidebar
--> see [Snowcapped Grids](wiki/Snowcapped-Grids)
+-> see [Snowcapped Grids](Snowcapped-Grids)
 
 ### Map
 The map displays the Biome layout as it is currently specified. Note that **areas that have no biome defined are not filled**, while these areas would be filled by the *closest* biome ingame. This is done so that it is easier to tell where each biome is actually defined.
