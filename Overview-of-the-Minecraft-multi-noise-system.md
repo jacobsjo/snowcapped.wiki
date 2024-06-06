@@ -2,7 +2,7 @@ This page describes how the Multi-Noise system in Minecraft works.
 
 ### Inputs
 
-The goal of the muli-noise system is to determine which biome is supposed to be generated at each X, Y, Z position. Do to this, the system uses 6 inputs named:
+The goal of the multi-noise system is to determine which biome is supposed to be generated at each X, Y, Z position. Do to this, the system uses 6 inputs named:
 - `temperature`
 - `humidity`
 - `erosion`
